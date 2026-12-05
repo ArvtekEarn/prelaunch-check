@@ -1,0 +1,24 @@
+{
+  "name": "prelaunch-check",
+  "displayName": "Prelaunch Check",
+  "version": "0.1.0",
+  "description": "Outside-view security check of a deployed AI-built web app before launch: leaked keys in bundles, open Supabase/Firebase, exposed .env/.git, CORS, headers. Then finds the cause in the repo and proposes fixes.",
+  "author": {
+    "name": "ArvtekEarn",
+    "url": "https://github.com/ArvtekEarn"
+  },
+  "homepage": "https://github.com/ArvtekEarn/prelaunch-check",
+  "repository": "https://github.com/ArvtekEarn/prelaunch-check",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "vibe-coding",
+    "supabase",
+    "firebase",
+    "web",
+    "launch"
+  ],
+  "skills": [
+    "./skill/"
+  ]
+}
