@@ -22,7 +22,7 @@ Then ask: *"check my app before launch: https://my-app.vercel.app"*. The skill r
 (RLS migrations, `NEXT_PUBLIC_` secrets, Firebase rules, deploy config), proposes the fixes, and checks the things a scan
 can't see (auth on API routes, IDOR, Stripe webhooks, rate limits on AI routes).
 
-## Or as a plain CLI (Python 3.9+, no dependencies)
+## Or as a plain CLI (Python 3.10+, no dependencies)
 ```bash
 python3 skill/prelaunch-check/scripts/prelaunch_check.py https://my-app.example            # passive: page, scripts, headers
 python3 skill/prelaunch-check/scripts/prelaunch_check.py https://my-app.example --authorized # + .env/.git, CORS, Supabase/Firebase reads

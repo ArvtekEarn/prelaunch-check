@@ -17,7 +17,7 @@ Find what anyone on the internet can see or read from the user's deployed app, t
 
 ## Workflow
 1. Get the deployed URL (production or preview). If the user only has local code, run step 3 and suggest deploying a preview.
-2. Run the scanner (Python 3.9+, no dependencies):
+2. Run the scanner (Python 3.10+, no dependencies):
    ```bash
    python3 <skill-dir>/scripts/prelaunch_check.py https://their-app.example --authorized
    ```
