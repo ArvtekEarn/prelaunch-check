@@ -1,8 +1,8 @@
 {
   "name": "prelaunch-check",
   "displayName": "Prelaunch Check",
-  "version": "0.1.0",
-  "description": "Outside-view security check of a deployed AI-built web app before launch: leaked keys in bundles, open Supabase/Firebase, exposed .env/.git, CORS, headers. Then finds the cause in the repo and proposes fixes.",
+  "version": "0.2.0",
+  "description": "Guided outside-view security checklist of a deployed AI-built web app before launch: leaked keys in bundles, open Supabase/Firebase, exposed .env/.git, CORS, headers. Then finds the cause in the repo and proposes fixes.",
   "author": {
     "name": "ArvtekEarn",
     "url": "https://github.com/ArvtekEarn"
