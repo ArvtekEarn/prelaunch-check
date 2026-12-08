@@ -36,8 +36,9 @@ or browser step at a time and read what they paste back.
    - A `Set-Cookie` whose name looks like a session (sess, auth, token, sid, jwt) without `Secure`, `HttpOnly` or
      `SameSite` → medium.
 2. **Secrets in the front-end code** (passive). Read the HTML, inline scripts and every same-site JS file
-   (`curl -s https://their-app.example/assets/index-xxxx.js | grep -oE 'sk-|sk_live_|AKIA|ghp_|xox|SG\.|re_|GOCSPX-|sb_secret_|BEGIN .*PRIVATE KEY|postgres://|mongodb'`
-   is a quick first pass the user can run). Critical: OpenAI keys (`sk-proj-…`, `sk-…T3BlbkFJ…`), Anthropic
+   (quick first pass the user can run: save the file with `curl -s -o app.js https://their-app.example/assets/index-xxxx.js`,
+   then `grep -oE 'sk-|sk_live_|AKIA|ghp_|xox|SG\.|re_|GOCSPX-|sb_secret_|BEGIN .*PRIVATE KEY|postgres://|mongodb' app.js`;
+   or search the Sources tab in browser DevTools for the same prefixes). Critical: OpenAI keys (`sk-proj-…`, `sk-…T3BlbkFJ…`), Anthropic
    (`sk-ant-api03-…`), Stripe live secret or restricted (`sk_live_`, `rk_live_`), AWS access key IDs (`AKIA…`, `ASIA…`),
    GitHub tokens (`ghp_`, `gho_`, `github_pat_`), Slack tokens (`xoxb-`, `xoxp-`), SendGrid (`SG.xxx.yyy`), Resend
    (`re_…`), Google OAuth client secrets (`GOCSPX-`), private keys (`-----BEGIN … PRIVATE KEY-----`), database URLs
